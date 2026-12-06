@@ -1,0 +1,31 @@
+{
+  "question_count": 81,
+  "holdout_size": 81,
+  "judge_methods": [
+    "azure_llm",
+    "lexical_fallback"
+  ],
+  "judge_method_requested": "azure_llm",
+  "mean_citation_precision": 0.83108613251947,
+  "mean_citation_recall": 0.803767134644505,
+  "gold_relative_citation_precision": 0.21271310993533216,
+  "gold_relative_citation_recall": 0.10713916291854146,
+  "average_nugget_coverage": 0.5558242274544161,
+  "nugget_coverage_count": {
+    "covered": 195,
+    "total": 272
+  },
+  "supported_claim_count": 548,
+  "unsupported_claim_count": 88,
+  "supported_claim_rate": 0.8616352201257862,
+  "unsupported_claim_rate": 0.13836477987421383,
+  "correct_abstention_count": 5,
+  "incorrect_abstention_count": 2,
+  "correct_abstention_rate": 0.06172839506172839,
+  "incorrect_abstention_rate": 0.024691358024691357,
+  "failure_type_counts": {
+    "success": 40,
+    "retrieval": 37,
+    "generation": 4
+  }
+}

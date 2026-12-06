@@ -1,0 +1,10 @@
+.venv/
+.env
+
+__pycache__/
+*.pyc
+
+data/index/batches/
+data/index/embeddings.npy
+data/index/metadata.pkl
+data/index/index.faiss
